@@ -1,0 +1,17 @@
+# Conda environment for TP2 AST/LPC
+# Generated: 2025-10-05T14:27:09.535047
+name: tp2-ast
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - jupyterlab
+  - ipykernel
+  - ipywidgets
+  - librosa>=0.10
+  - matplotlib>=3.8
+  - numba
+  - numpy>=1.26
+  - pandas
+  - pysoundfile
+  - scipy>=1.11
